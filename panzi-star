@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>盤子星｜周邊交換與選物市集</title>
+  <meta name="description" content="盤子星是一個能讓你輕鬆買賣、交換周邊的星球市集。從7歲到50歲都能找到喜歡的收藏品！" />
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/616/616408.png" />
+  <style>
+    body {
+      font-family: "Noto Sans TC", sans-serif;
+      background: #fffafc;
+      margin: 0;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #ffd6e0, #fff2b2);
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h1 {
+      margin: 0;
+      font-size: 2em;
+      color: #444;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #555;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+    nav a:hover {
+      color: #ff7b9c;
+    }
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      padding: 15px;
+      text-align: center;
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 15px;
+    }
+    .card h3 {
+      margin: 10px 0;
+      font-size: 1.1em;
+      color: #444;
+    }
+    .card p {
+      font-size: 0.9em;
+      color: #777;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9em;
+      background: #fff5f8;
+      color: #666;
+      margin-top: 50px;
+    }
+    button {
+      background: #ffb6c1;
+      border: none;
+      border-radius: 12px;
+      padding: 10px 18px;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ff8ca0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌟 盤子星 Planet</h1>
+    <nav>
+      <a href="#">首頁</a>
+      <a href="#">買周邊</a>
+      <a href="#">交換區</a>
+      <a href="#">我的收藏</a>
+      <a href="#">登入</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="card">
+      <img src="https://source.unsplash.com/random/300x200?plush" alt="商品">
+      <h3>可愛娃娃吊飾</h3>
+      <p>NT$150 ｜ 支援交換</p>
+      <button>立即購買</button>
+    </div>
+    <div class="card">
+      <img src="https://source.unsplash.com/random/300x200?keychain" alt="商品">
+      <h3>限量鑰匙圈</h3>
+      <p>NT$80 ｜ 僅販售</p>
+      <button>加入購物車</button>
+    </div>
+    <div class="card">
+      <img src="https://source.unsplash.com/random/300x200?poster" alt="商品">
+      <h3>演唱會海報</h3>
+      <p>NT$120 ｜ 可議價</p>
+      <button>查看詳情</button>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 盤子星 Planet ｜ 交換快樂，收藏滿滿！
+  </footer>
+</body>
+</html>
